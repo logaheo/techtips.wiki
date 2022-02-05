@@ -1,4 +1,6 @@
 
+### 1. Generate keys
+
  `ssh-keygen -t rsa -b 4096`
 > Generating public/private rsa key pair.
 
@@ -10,7 +12,10 @@
 
 `ssh-add ~/.ssh/id_rsa`
 
+
+### 2. Show pub key
+
 `more ~/.ssh/id_rsa.pub`
 
-_Copy pub key to github_
+### 3. Copy pub key to github
 
