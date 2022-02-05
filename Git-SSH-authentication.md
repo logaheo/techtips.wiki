@@ -1,5 +1,5 @@
 
-### 1. Generate keys
+### 1. Generate keys (if not generated previously)
 
  `ssh-keygen -t rsa -b 4096`
 > Generating public/private rsa key pair.
